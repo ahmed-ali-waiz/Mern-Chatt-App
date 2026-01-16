@@ -1,0 +1,20 @@
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.12);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+/* Make sure text inside glass is dark for contrast */
+.glass input,
+.glass label,
+.glass {
+  color: #222 !important;
+}
+
+.glass input::placeholder {
+  color: #888 !important;
+  opacity: 1;
+}
